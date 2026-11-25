@@ -15,7 +15,7 @@ works/Midnight Ambiguous Zone/
 works/Gossip Love/
 
 # agent / AI handover notes: local-only, never publish
-CLAUDE.md
+# CLAUDE.md is committed on purpose: it holds the standing permissions for Claude sessions
 CLAUDE.local.md
 AGENTS.md
 *.local.md
